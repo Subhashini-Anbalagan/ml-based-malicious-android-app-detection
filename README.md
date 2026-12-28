@@ -18,7 +18,7 @@
 
 ## 🛡️ About the Project
 
-**Machine Learning Based Malicious Application Detection Using Android** is my **BCA mini project**, completed at **Dr. MGR Janaki College of Arts and Science for Women** with **Pantech e Learning** (15 February – 3 March 2023), as a team project with T. Revathi and P. Monisha.
+**Machine Learning Based Malicious Application Detection Using Android** is my **BCA mini project**, completed at **Dr. MGR Janaki College of Arts and Science for Women** with **Pantech e Learning** (15 February – 3 March 2023).
 
 Android apps ask for permissions such as reading SMS, accessing phone state, or using the network. Malicious apps often request unusual or sensitive permission combinations. This project studies those permission patterns and trains classification models to separate **benign** apps from **malware**.
 
