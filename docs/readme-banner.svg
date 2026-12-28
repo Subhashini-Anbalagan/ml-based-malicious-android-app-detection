@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="ML-Based Malicious Android App Detection">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04150f"/><stop offset=".55" stop-color="#06281c"/><stop offset="1" stop-color="#0a3d2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ddc84"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <g stroke="#3ddc84" stroke-opacity=".14">
+    <path d="M0 85H1200M0 170H1200M0 255H1200M200 0V340M400 0V340M600 0V340M800 0V340M1000 0V340"/>
+  </g>
+  <!-- shield -->
+  <g transform="translate(88,62)" filter="url(#glow)">
+    <path d="M90 0 L170 34 V104 C170 162 136 198 90 216 C44 198 10 162 10 104 V34 Z" fill="#0b3524" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M52 108 L82 138 L132 74" fill="none" stroke="#3ddc84" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-dasharray" values="0 160;160 0;160 0" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="90" cy="52" r="7" fill="#22d3ee"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- scan line -->
+  <rect x="60" y="40" width="4" height="260" rx="2" fill="#22d3ee" opacity=".65" filter="url(#glow)">
+    <animate attributeName="x" values="60;1136;60" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="330" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="800" fill="#ffffff">ML-Based Malicious</text>
+  <text x="330" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="800" fill="url(#accent)">Android App Detection</text>
+  <text x="332" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#b7e4c7">Detecting malicious apps from Android permission patterns</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">
+    <rect x="330" y="240" width="150" height="36" rx="18" fill="#0e4d31" stroke="#3ddc84"/><text x="356" y="264" fill="#d1fae5">PYTHON · ML</text>
+    <rect x="496" y="240" width="196" height="36" rx="18" fill="#0e3a4d" stroke="#22d3ee"/><text x="522" y="264" fill="#cffafe">SCIKIT-LEARN</text>
+    <rect x="708" y="240" width="176" height="36" rx="18" fill="#0e4d31" stroke="#3ddc84"/><text x="734" y="264" fill="#d1fae5">ANDROID SECURITY</text>
+  </g>
+</svg>
